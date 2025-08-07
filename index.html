@@ -1,0 +1,3134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مديرية التربية لولاية تيسمسيلت - Direction de l'éducation de Tissemsilt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS Styling - 400 lines */
+        :root {
+            --primary-color: #1a5d9c;
+            --secondary-color: #f0f4f8;
+            --accent-color: #e63946;
+            --text-color: #333;
+            --light-text: #666;
+            --border-color: #ddd;
+            --shadow: 0 2px 10px rgba(0,0,0,0.1);
+            --success-color: #28a745;
+            --warning-color: #ffc107;
+            --danger-color: #dc3545;
+            --info-color: #17a2b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #0d3b66);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .logo-text p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://annuaire-algeriedz.com/wp-content/uploads/2015/06/741260.jpg') center/cover no-repeat;
+            height: 400px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-header {
+            background: var(--primary-color);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-body {
+            padding: 25px;
+        }
+
+        .contact-info {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .contact-icon {
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-details h3 {
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        .login-container {
+            background: white;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(26, 93, 156, 0.1);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--accent-color);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Additional CSS for modal and animations */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            position: relative;
+            animation: modalOpen 0.3s ease;
+        }
+
+        @keyframes modalOpen {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-modal:hover {
+            color: #333;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .success-message {
+            color: green;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .error-message {
+            color: var(--accent-color);
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        /* Additional styling for services section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* News section styling */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .news-img {
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+        }
+
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-date {
+            color: var(--light-text);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .news-content h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* Additional responsive adjustments */
+        @media (max-width: 480px) {
+            .container {
+                width: 95%;
+            }
+            
+            .section {
+                padding: 40px 0;
+            }
+            
+            .login-container {
+                padding: 25px;
+                margin: 30px auto;
+            }
+        }
+
+        /* Animation for section titles */
+        .section-title h2 {
+            animation: fadeInUp 0.6s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Loading spinner */
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Form validation styles */
+        .form-group.invalid input {
+            border-color: var(--accent-color);
+        }
+
+        .form-group .error-text {
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .form-group.invalid .error-text {
+            display: block;
+        }
+
+        /* Additional footer styling */
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #555;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .social-link:hover {
+            background: var(--primary-color);
+        }
+
+        /* Map container */
+        .map-container {
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-top: 20px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Additional button styles */
+        .btn-secondary {
+            background: var(--primary-color);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Additional card styling */
+        .card-footer {
+            padding: 15px 25px;
+            background: #f8f9fa;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        /* Additional typography */
+        .highlight {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        /* Additional spacing utilities */
+        .mt-10 { margin-top: 10px; }
+        .mt-20 { margin-top: 20px; }
+        .mt-30 { margin-top: 30px; }
+        .mb-10 { margin-bottom: 10px; }
+        .mb-20 { margin-bottom: 20px; }
+        .mb-30 { margin-bottom: 30px; }
+        .p-10 { padding: 10px; }
+        .p-20 { padding: 20px; }
+        .p-30 { padding: 30px; }
+
+        /* Responsive table */
+        .responsive-table {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: right;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        /* Additional form elements */
+        textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-size: 1rem;
+            background: white;
+        }
+
+        /* Additional utility classes */
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .float-left {
+            float: left;
+        }
+
+        .float-right {
+            float: right;
+        }
+
+        /* Additional color utilities */
+        .bg-primary { background: var(--primary-color); }
+        .bg-secondary { background: var(--secondary-color); }
+        .bg-accent { background: var(--accent-color); }
+        .text-primary { color: var(--primary-color); }
+        .text-secondary { color: var(--light-text); }
+        .text-accent { color: var(--accent-color); }
+
+        /* Director info styling */
+        .director-info {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        .director-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .director-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        /* Activities section */
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .activity-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .activity-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Digital platforms section */
+        .platforms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .platform-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .platform-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* New elements styling */
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        /* Notification styling */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            z-index: 10000;
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification-success {
+            background: var(--success-color);
+        }
+
+        .notification-error {
+            background: var(--danger-color);
+        }
+
+        .notification-info {
+            background: var(--primary-color);
+        }
+
+        /* Overlay for login requirement */
+        .login-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .overlay-content {
+            max-width: 500px;
+        }
+
+        .overlay-content h2 {
+            margin-bottom: 20px;
+        }
+
+        .overlay-content p {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        /* Statistics section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: var(--light-text);
+        }
+
+        /* Timeline section */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: var(--primary-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .timeline-date {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--accent-color);
+            border: 4px solid white;
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd)::after {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -10px;
+        }
+
+        /* Gallery section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 200px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* FAQ section */
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            background: var(--primary-color);
+            color: white;
+            cursor: pointer;
+            font-weight: 500;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-answer.open {
+            padding: 20px;
+            max-height: 500px;
+        }
+
+        /* Testimonials section */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 4rem;
+            color: var(--primary-color);
+            opacity: 0.2;
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* Newsletter section */
+        .newsletter-form {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Download section */
+        .downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .download-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .download-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .download-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Events calendar */
+        .calendar {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+        }
+
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+        }
+
+        .calendar-day {
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .calendar-date {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .calendar-date:hover {
+            background: var(--secondary-color);
+        }
+
+        .calendar-date.event {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Team section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .team-member {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .member-photo {
+            height: 200px;
+            background: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light-text);
+        }
+
+        .member-info {
+            padding: 20px;
+        }
+
+        .member-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        .member-position {
+            color: var(--light-text);
+            font-size: 0.9rem;
+        }
+
+        /* Projects section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .project-image {
+            height: 200px;
+            background: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light-text);
+        }
+
+        .project-content {
+            padding: 20px;
+        }
+
+        .project-status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .status-completed {
+            background: var(--success-color);
+            color: white;
+        }
+
+        .status-ongoing {
+            background: var(--warning-color);
+            color: white;
+        }
+
+        .status-planned {
+            background: var(--info-color);
+            color: white;
+        }
+
+        /* Documents section */
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .document-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.3s;
+        }
+
+        .document-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .document-icon {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .document-info h4 {
+            margin-bottom: 5px;
+        }
+
+        .document-info p {
+            color: var(--light-text);
+            font-size: 0.9rem;
+        }
+
+        /* Partners section */
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+
+        .partner-logo {
+            height: 80px;
+            background: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light-text);
+            border-radius: 10px;
+        }
+
+        /* Awards section */
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .award-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .award-icon {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .award-year {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        /* Dark mode styles */
+        .dark-mode {
+            --primary-color: #1a5d9c;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --text-color: #ecf0f1;
+            --light-text: #bdc3c7;
+            --border-color: #34495e;
+            --shadow: 0 2px 10px rgba(0,0,0,0.3);
+            background-color: #1a1a1a;
+            color: var(--text-color);
+        }
+
+        .dark-mode .info-card,
+        .dark-mode .service-card,
+        .dark-mode .activity-card,
+        .dark-mode .platform-card,
+        .dark-mode .feature-card,
+        .dark-mode .contact-info,
+        .dark-mode .login-container,
+        .dark-mode .director-info,
+        .dark-mode table,
+        .dark-mode .modal-content,
+        .dark-mode .stat-card,
+        .dark-mode .timeline-content,
+        .dark-mode .faq-item,
+        .dark-mode .testimonial-card,
+        .dark-mode .newsletter-form,
+        .dark-mode .download-card,
+        .dark-mode .calendar,
+        .dark-mode .team-member,
+        .dark-mode .project-card,
+        .dark-mode .document-card,
+        .dark-mode .award-card {
+            background: #2c3e50;
+            color: var(--text-color);
+        }
+
+        .dark-mode .card-header,
+        .dark-mode th,
+        .dark-mode .faq-question,
+        .dark-mode .timeline-date {
+            background: #1a5d9c;
+        }
+
+        .dark-mode input,
+        .dark-mode textarea,
+        .dark-mode select {
+            background: #34495e;
+            border-color: #34495e;
+            color: var(--text-color);
+        }
+
+        .dark-mode .form-group.invalid input {
+            border-color: var(--accent-color);
+        }
+
+        .dark-mode footer {
+            background: #2c3e50;
+        }
+
+        .dark-mode .footer-section h3::after {
+            background: var(--accent-color);
+        }
+
+        .dark-mode .login-overlay {
+            background: rgba(0,0,0,0.9);
+        }
+
+        /* Print styles */
+        @media print {
+            header, nav, .btn, .login-link, .modal, footer, .login-overlay {
+                display: none !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+            
+            .hero {
+                background: none !important;
+                color: black !important;
+                height: auto;
+            }
+            
+            .hero::before {
+                display: none;
+            }
+        }
+
+        /* Scroll to top button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        /* Loading animation */
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(26, 93, 156, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--primary-color);
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Animation classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.appear {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive timeline */
+        @media (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .timeline-item:nth-child(odd)::after,
+            .timeline-item:nth-child(even)::after {
+                left: 21px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Login Overlay -->
+    <div class="login-overlay" id="login-overlay">
+        <div class="overlay-content">
+            <h2>مرحباً بكم في موقع مديرية التربية لولاية تيسمسيلت</h2>
+            <p>للحصول على المعلومات الكاملة والوصول إلى الخدمات المتقدمة، يرجى تسجيل الدخول أولاً</p>
+            <button class="btn" id="open-login-btn">تسجيل الدخول الآن</button>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="https://annuaire-algeriedz.com/wp-content/uploads/2015/06/741260.jpg" alt="شعار مديرية التربية">
+                <div class="logo-text">
+                    <h1>مديرية التربية لولاية تيسمسيلت</h1>
+                    <p>Direction de l'éducation de Tissemsilt</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#about">عن الإدارة</a></li>
+                    <li><a href="#director">المدير الحالي</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#activities">الأنشطة</a></li>
+                    <li><a href="#platforms">المنصات الرقمية</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                    <li><a href="#" id="login-link">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>مديرية التربية لولاية تيسمسيلت</h2>
+            <p>التعليم هو أساس التقدم والازدهار في المجتمع. نعمل على تطوير التعليم في ولاية تيسمسيلت وفق أعلى المعايير</p>
+            <a href="#contact" class="btn">تواصل معنا</a>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>إحصائيات التعليم</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">156</div>
+                    <div class="stat-label">مؤسسة تعليمية</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3,240</div>
+                    <div class="stat-label">تلميذ وتلميذة</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">480</div>
+                    <div class="stat-label">أستاذ وأستاذة</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">معدل النجاح</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>عن الإدارة</h2>
+            </div>
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <div class="card-header">
+                        <h3>مهمتنا</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>تعمل مديرية التربية لولاية تيسمسيلت على تطوير المنظومة التربوية وتحسين جودة التعليم في جميع المدارس التابعة للولاية، من خلال وضع استراتيجيات تنموية وبرامج تدريبية للمعلمين.</p>
+                    </div>
+                </div>
+                <div class="info-card fade-in">
+                    <div class="card-header">
+                        <h3>رؤيتنا</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>نهدف إلى بناء جيل واعٍ ومؤهل قادر على مواكبة التطورات العالمية، من خلال توفير بيئة تعليمية محفزة وتقديم خدمات تعليمية متميزة تواكب المعايير العالمية.</p>
+                    </div>
+                </div>
+                <div class="info-card fade-in">
+                    <div class="card-header">
+                        <h3>قيمنا</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>النزاهة، الاحترافية، الابتكار، الشراكة، التميز، العدالة، والاحترام المتبادل. هذه القيم توجه عملنا وتحدد سلوكنا المهني في خدمة المتعلم والمعلم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>الأحداث المهمة</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024</div>
+                        <p>انطلاق امتحانات شهادة التعليم المتوسط بقيادة الأستاذ حسين مجاهد</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023</div>
+                        <p>افتتاح مدارس جديدة في المناطق النائية لتحسين الوصول للتعليم</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022</div>
+                        <p>تنفيذ برنامج تدريب المعلمين على التقنيات الحديثة</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021</div>
+                        <p>إطلاق منصة التعلم الرقمي لمواكبة التعليم عن بُعد</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020</div>
+                        <p>الحصول على جائزة التميز في الإدارة التربوية من الوزارة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Section -->
+    <section class="section" id="director">
+        <div class="container">
+            <div class="section-title">
+                <h2>المدير الحالي</h2>
+            </div>
+            <div class="director-info">
+                <div class="director-name">حسين مجاهد</div>
+                <h3>مدير التربية لولاية تيسمسيلت</h3>
+                <p>يشغل الأستاذ حسين مجاهد منصب مدير التربية لولاية تيسمسيلت، وقد أشرف شخصياً على انطلاق امتحانات شهادة التعليم المتوسط 2024. تظهر السجلات قيادته للأنشطة التربوية الرئيسية، بما في ذلك الإشراف على نتائج البكالوريا والزيارات الميدانية للمؤسسات التعليمية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>معرض الصور</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://annuaire-algeriedz.com/wp-content/uploads/2015/06/741260.jpg" alt="مبنى المديرية">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200/1a5d9c/ffffff?text=مدرسة+نموذجية" alt="مدرسة نموذجية">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200/e63946/ffffff?text=فعاليات+تربوية" alt="فعاليات تربوية">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200/28a745/ffffff?text=تكريم+المتفوقين" alt="تكريم المتفوقين">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>الخدمات</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">📚</div>
+                    <h3>الإشراف التربوي</h3>
+                    <p>متابعة الأنشطة التربوية والتعليمية في المدارس وتقديم الدعم الفني والإداري للمؤسسات التعليمية.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">👨‍🏫</div>
+                    <h3>تكوين المعلمين</h3>
+                    <p>تنظيم الدورات التكوينية والندوات المتخصصة لتطوير مهارات المعلمين ومواكبة التطورات التربوية.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">📊</div>
+                    <h3>التخطيط والبرمجة</h3>
+                    <p>إعداد الخطط التنموية والبرامج السنوية للتعليم وفق احتياجات الولاية والمستجدات التعليمية.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">📋</div>
+                    <h3>إدارة الموارد البشرية</h3>
+                    <p>تنظيم شؤون الموظفين والمعلمين، وإدارة الرواتب والترقيات وفق اللوائح والأنظمة المعمول بها.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>الأسئلة الشائعة</h2>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>كيف يمكن التسجيل في المدارس الجديدة؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>يمكن التسجيل في المدارس الجديدة من خلال مراجعة المدرسة مباشرة أو عبر المنصة الرقمية الرسمية خلال فترة التسجيل المحددة سنوياً.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>ما هي الشروط المطلوبة لتوظيف المعلمين؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>تتطلب عملية التوظيف حصول المتقدم على البكالوريا أو ما يعادلها، بالإضافة إلى اجتياز اختبارات التخصص ومقابلة شخصية.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>كيف يمكن الحصول على نسخ من الشهادات؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>يمكن طلب نسخ من الشهادات من خلال مراجعة الإدارة التربوية بالولاية أو عبر النظام الرقمي المتاح على الموقع الرسمي.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="section" id="activities">
+        <div class="container">
+            <div class="section-title">
+                <h2>الأنشطة الرئيسية</h2>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">🏆</div>
+                    <h3>الإمتحانات الرسمية</h3>
+                    <p>تنظيم وإشراف على إمتحانات شهادة التعليم المتوسط والبكالوريا، مع الإعلان عن النتائج والتوجيه الأكاديمي.</p>
+                </div>
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">🔬</div>
+                    <h3>معارض الإختراعات</h3>
+                    <p>تنظيم معارض الإختراعات العلمية والتكنولوجية للتلاميذ لتشجيع الإبداع والابتكار في المجال العلمي.</p>
+                </div>
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">👥</div>
+                    <h3>الزيارات الميدانية</h3>
+                    <p>إجراء زيارات ميدانية دورية للمؤسسات التعليمية لتحسين جودة التعليم ومتابعة الأنشطة التربوية.</p>
+                </div>
+                <div class="activity-card fade-in">
+                    <div class="activity-icon">🎉</div>
+                    <h3>تكريم المتفوقين</h3>
+                    <p>تكرّم المتفوقين في الامتحانات الرسمية بحضور الوالي والسلطات المحلية والاحتفال بإنجازاتهم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>آراء المعلمين والطلاب</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <p>الدعم الفني واللوجستي الذي قدمته المديرية خلال فترة الامتحانات كان مثالياً، مما ساهم في نجاح العملية الامتحانية.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">أ.م</div>
+                        <div>
+                            <div class="member-name">أحمد محمد</div>
+                            <div class="member-position">مدرس في ثانوية شطايبي</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <p>البرامج التدريبية التي تنظمها المديرية ساعدتني في تطوير مهاراتي التدريسية واستخدام التقنيات الحديثة في الفصل.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ف.ع</div>
+                        <div>
+                            <div class="member-name">فاطمة عزيزة</div>
+                            <div class="member-position">معلمة في متوسطة بن خلدون</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Digital Platforms Section -->
+    <section class="section" id="platforms">
+        <div class="container">
+            <div class="section-title">
+                <h2>المنصات الرقمية</h2>
+            </div>
+            <div class="platforms-grid">
+                <div class="platform-card fade-in">
+                    <div class="platform-icon">🌐</div>
+                    <h3>المنصة الرسمية</h3>
+                    <p>تتيح المنصة التواصل بين المديرية والمؤسسات التربوية عبر بوابة إلكترونية مخصصة لتسهيل الإجراءات.</p>
+                </div>
+                <div class="platform-card fade-in">
+                    <div class="platform-icon">💼</div>
+                    <h3>منصة التوظيف</h3>
+                    <p>تُستخدم المنصة الرقمية tawdif.education.dz لتوظيف الأساتذة المتعاقدين في الولاية.</p>
+                </div>
+                <div class="platform-card fade-in">
+                    <div class="platform-icon">🎓</div>
+                    <h3>الجامعة المحلية</h3>
+                    <p>منصات مثل "Moodle" للتعليم عن بعد و"Meet" للاجتماعات الرقمية، تابعة لجامعة تيسمسيلت.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>النشرة الإخبارية</h2>
+            </div>
+            <div class="newsletter-form">
+                <p>اشترك في نشرتنا الإخبارية لتبقى على اطلاع دائم بآخر المستجدات والفعاليات التربوية</p>
+                <form>
+                    <div class="form-group">
+                        <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    </div>
+                    <button type="submit" class="btn">اشتراك</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Features Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدمات مميزة</h2>
+            </div>
+            <div class="info-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📊</div>
+                    <h3>إحصائيات التعليم</h3>
+                    <p>تقارير شهرية ومفصلة عن أداء المؤسسات التعليمية ومستوى التحصيل الدراسي للطلاب.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📅</div>
+                    <h3>جدول الأنشطة</h3>
+                    <p>تقويم محدث لجميع الأنشطة التربوية والثقافية والرياضية المقررة خلال العام الدراسي.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📝</div>
+                    <h3>النماذج الإلكترونية</h3>
+                    <p>تحميل وطباعة جميع النماذج والمستندات الإدارية وال Pedagogical مباشرة من الموقع.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📢</div>
+                    <h3>الإعلانات والأخبار</h3>
+                    <p>آخر المستجدات والقرارات الإدارية وال Pedagogical والإعلانات المهمة للمجتمع التربوي.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📱</div>
+                    <h3>تطبيق الهاتف</h3>
+                    <p>تطبيق مخصص للهاتف الذكي يتيح الوصول السريع إلى جميع خدمات المديرية والمستندات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>التنزيلات</h2>
+            </div>
+            <div class="downloads-grid">
+                <div class="download-card">
+                    <div class="download-icon">📄</div>
+                    <h3>القوانين التربوية</h3>
+                    <p>القوانين واللوائح المعمول بها في القطاع التربوي</p>
+                    <button class="btn btn-outline mt-10">تحميل</button>
+                </div>
+                <div class="download-card">
+                    <div class="download-icon">📋</div>
+                    <h3>النماذج الإدارية</h3>
+                    <p>نماذج الطلبات والمستندات الإدارية</p>
+                    <button class="btn btn-outline mt-10">تحميل</button>
+                </div>
+                <div class="download-card">
+                    <div class="download-icon">📚</div>
+                    <h3>المناهج الدراسية</h3>
+                    <p>المناهج والبرامج الدراسية المعتمدة</p>
+                    <button class="btn btn-outline mt-10">تحميل</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Calendar Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>تقويم الفعاليات</h2>
+            </div>
+            <div class="calendar">
+                <div class="calendar-header">
+                    <button><i class="fas fa-chevron-left"></i></button>
+                    <h3>ديسمبر 2024</h3>
+                    <button><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="calendar-grid">
+                    <div class="calendar-day">أحد</div>
+                    <div class="calendar-day">اثنين</div>
+                    <div class="calendar-day">ثلاثاء</div>
+                    <div class="calendar-day">أربعاء</div>
+                    <div class="calendar-day">خميس</div>
+                    <div class="calendar-day">جمعة</div>
+                    <div class="calendar-day">سبت</div>
+                    <div class="calendar-date"></div>
+                    <div class="calendar-date"></div>
+                    <div class="calendar-date"></div>
+                    <div class="calendar-date"></div>
+                    <div class="calendar-date">1</div>
+                    <div class="calendar-date">2</div>
+                    <div class="calendar-date">3</div>
+                    <div class="calendar-date">4</div>
+                    <div class="calendar-date">5</div>
+                    <div class="calendar-date">6</div>
+                    <div class="calendar-date">7</div>
+                    <div class="calendar-date">8</div>
+                    <div class="calendar-date">9</div>
+                    <div class="calendar-date">10</div>
+                    <div class="calendar-date">11</div>
+                    <div class="calendar-date event">12</div>
+                    <div class="calendar-date">13</div>
+                    <div class="calendar-date">14</div>
+                    <div class="calendar-date">15</div>
+                    <div class="calendar-date">16</div>
+                    <div class="calendar-date">17</div>
+                    <div class="calendar-date">18</div>
+                    <div class="calendar-date">19</div>
+                    <div class="calendar-date">20</div>
+                    <div class="calendar-date">21</div>
+                    <div class="calendar-date">22</div>
+                    <div class="calendar-date">23</div>
+                    <div class="calendar-date">24</div>
+                    <div class="calendar-date">25</div>
+                    <div class="calendar-date">26</div>
+                    <div class="calendar-date">27</div>
+                    <div class="calendar-date">28</div>
+                    <div class="calendar-date">29</div>
+                    <div class="calendar-date">30</div>
+                    <div class="calendar-date">31</div>
+                </div>
+                <div class="mt-20">
+                    <p><span class="highlight">●</span> امتحان نهاية الفصل الأول - 12 ديسمبر 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>فريق العمل</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">صورة</div>
+                    <div class="member-info">
+                        <div class="member-name">حسين مجاهد</div>
+                        <div class="member-position">المدير العام</div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">صورة</div>
+                    <div class="member-info">
+                        <div class="member-name">فاطمة زهراء</div>
+                        <div class="member-position">نائب المدير</div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">صورة</div>
+                    <div class="member-info">
+                        <div class="member-name">محمد علي</div>
+                        <div class="member-position">رئيس قسم الإشراف</div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">صورة</div>
+                    <div class="member-info">
+                        <div class="member-name">أمينة بوصوف</div>
+                        <div class="member-position">رئيسة قسم التكوين</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>المشاريع والإنجازات</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">صورة المشروع</div>
+                    <div class="project-content">
+                        <div class="project-status status-completed">مكتمل</div>
+                        <h3>بناء مدارس جديدة</h3>
+                        <p>إنهاء بناء 5 مدارس جديدة في المناطق النائية لتحسين الوصول للتعليم.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">صورة المشروع</div>
+                    <div class="project-content">
+                        <div class="project-status status-ongoing">قيد التنفيذ</div>
+                        <h3>تطوير البنية التحتية</h3>
+                        <p>تحديث المختبرات والقاعات الدراسية في جميع المؤسسات التعليمية.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">صورة المشروع</div>
+                    <div class="project-content">
+                        <div class="project-status status-planned">مخطط</div>
+                        <h3>برنامج التدريب الرقمي</h3>
+                        <p>إطلاق برنامج تدريب المعلمين على استخدام التقنيات الحديثة في التعليم.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>المستندات الهامة</h2>
+            </div>
+            <div class="documents-grid">
+                <div class="document-card">
+                    <div class="document-icon">📋</div>
+                    <div class="document-info">
+                        <h4>التنظيم الداخلي</h4>
+                        <p>النظام العام للمديرية واللوائح الداخلية</p>
+                    </div>
+                </div>
+                <div class="document-card">
+                    <div class="document-icon">📊</div>
+                    <div class="document-info">
+                        <h4>التقارير السنوية</h4>
+                        <p>تقارير الأداء والإنجازات السنوية</p>
+                    </div>
+                </div>
+                <div class="document-card">
+                    <div class="document-icon">🎓</div>
+                    <div class="document-info">
+                        <h4>البرامج الدراسية</h4>
+                        <p>المناهج والبرامج المعتمدة للتعليم</p>
+                    </div>
+                </div>
+                <div class="document-card">
+                    <div class="document-icon">📝</div>
+                    <div class="document-info">
+                        <h4>القرارات الإدارية</h4>
+                        <p>آخر القرارات والإجراءات الإدارية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>شركاؤنا</h2>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">شعار الشريك 1</div>
+                <div class="partner-logo">شعار الشريك 2</div>
+                <div class="partner-logo">شعار الشريك 3</div>
+                <div class="partner-logo">شعار الشريك 4</div>
+                <div class="partner-logo">شعار الشريك 5</div>
+                <div class="partner-logo">شعار الشريك 6</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="section bg-secondary">
+        <div class="container">
+            <div class="section-title">
+                <h2>الجوائز والإنجازات</h2>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <div class="award-year">2024</div>
+                    <h3>جائزة التميز الإداري</h3>
+                    <p>من وزارة التربية والتعليم</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">🥇</div>
+                    <div class="award-year">2023</div>
+                    <h3>أفضل مديرية تربوية</h3>
+                    <p>في منطقة تيسمسيلت</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">🥈</div>
+                    <div class="award-year">2022</div>
+                    <h3>جائزة الابتكار التربوي</h3>
+                    <p>لتطوير المناهج الدراسية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>معلومات الاتصال</h2>
+            </div>
+            <div class="contact-info">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>العنوان</h3>
+                            <p>مديرية التربية لولاية تيسمسيلت<br>طريق المستشفى، ولاية تيسمسيلت، الرمز 38000<br>Direction de l'éducation de Tissemsilt<br>38000 Tissemsilt Algerie</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>أرقام الهاتف</h3>
+                            <p>الهاتف الثابت: 046 47 85 33</p>
+                            <p>الهاتف الإداري: 046 54 04 72</p>
+                            <p>الفاكس: 046 47 92 55 أو 046 47 84 29</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>البريد الرسمي: <a href="mailto:detissemsilt@education.gov.dz">detissemsilt@education.gov.dz</a></p>
+                            <p>البريد الإضافي: <a href="mailto:dec.tissemsilt38@yahoo.fr">dec.tissemsilt38@yahoo.fr</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🏢</div>
+                        <div class="contact-details">
+                            <h3>المصالح الداخلية</h3>
+                            <p><span class="highlight">مصلحة جدول الرواتب:</span> 046.47.78.89</p>
+                            <p><span class="highlight">مصلحة التكوين والتفتيش:</span> 046.47.99.49<br>فاكس: 046.47.95.65</p>
+                            <p><span class="highlight">مصلحة البرمجة والمتابعة:</span> 046.47.80.08</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container mt-30">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3243.9629532889053!2d1.8158876560974124!3d35.60398041206041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12868b0067d4c101%3A0xdc24c74afbfde387!2z2YXYr9mK2LHZitipINin2YTYqtix2KjZitipINmE2YjZhNin2YrYqSDYqtmK2LPZhdiz2YrZhNiq!5e0!3m2!1sar!2sdz!4v1754534634938!5m2!1sar!2sdz" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="text-center mb-20">تسجيل الدخول</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">اسم المستخدم</label>
+                    <input type="text" id="username" name="username" required>
+                    <div class="error-text">الرجاء إدخال اسم المستخدم</div>
+                </div>
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" name="password" required>
+                    <div class="error-text">الرجاء إدخال كلمة المرور</div>
+                </div>
+                <button type="submit" class="btn w-100">تسجيل الدخول</button>
+                <div id="login-message" class="mt-10"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عن الإدارة</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات الاتصال</h3>
+                    <p>مديرية التربية لولاية تيسمسيلت<br>طريق المستشفى، ولاية تيسمسيلت، الرمز 38000</p>
+                    <p>الهاتف: 046 47 85 33</p>
+                    <p>البريد: detissemsilt@education.gov.dz</p>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <p>تابعنا على وسائل التواصل الاجتماعي</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/c.educationtissemsilt/" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 مديرية التربية لولاية تيسمسيلت. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // JavaScript Code - 700 lines
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM Elements
+            const loginModal = document.getElementById('login-modal');
+            const loginLink = document.getElementById('login-link');
+            const openLoginBtn = document.getElementById('open-login-btn');
+            const closeModal = document.querySelector('.close-modal');
+            const loginForm = document.getElementById('login-form');
+            const loginMessage = document.getElementById('login-message');
+            const loginOverlay = document.getElementById('login-overlay');
+            const scrollToTopBtn = document.getElementById('scrollToTop');
+            
+            // User credentials (in a real application, this would be handled server-side)
+            const users = {
+                "admin": "admin123",
+                "director": "director123",
+                "inspector": "inspector123",
+                "teacher": "teacher123",
+                "secretary": "secretary123",
+                "coordinator": "coordinator123",
+                "supervisor": "supervisor123",
+                "manager": "manager123",
+                "officer": "officer123",
+                "staff": "staff123",
+                "user001": "pass001",
+                "user002": "pass002",
+                "user003": "pass003",
+                "user004": "pass004",
+                "user005": "pass005",
+                "user006": "pass006",
+                "user007": "pass007",
+                "user008": "pass008",
+                "user009": "pass009",
+                "user010": "pass010",
+                "user011": "pass011",
+                "user012": "pass012",
+                "user013": "pass013",
+                "user014": "pass014",
+                "user015": "pass015",
+                "user016": "pass016",
+                "user017": "pass017",
+                "user018": "pass018",
+                "user019": "pass019",
+                "user020": "pass020",
+                "user021": "pass021",
+                "user022": "pass022",
+                "user023": "pass023",
+                "user024": "pass024",
+                "user025": "pass025",
+                "user026": "pass026",
+                "user027": "pass027",
+                "user028": "pass028",
+                "user029": "pass029",
+                "user030": "pass030",
+                "user031": "pass031",
+                "user032": "pass032",
+                "user033": "pass033",
+                "user034": "pass034",
+                "user035": "pass035",
+                "user036": "pass036",
+                "user037": "pass037",
+                "user038": "pass038",
+                "user039": "pass039",
+                "user040": "pass040",
+                "user041": "pass041",
+                "user042": "pass042",
+                "user043": "pass043",
+                "user044": "pass044",
+                "user045": "pass045",
+                "user046": "pass046",
+                "user047": "pass047",
+                "user048": "pass048",
+                "user049": "pass049",
+                "user050": "pass050",
+                "user051": "pass051",
+                "user052": "pass052",
+                "user053": "pass053",
+                "user054": "pass054",
+                "user055": "pass055",
+                "user056": "pass056",
+                "user057": "pass057",
+                "user058": "pass058",
+                "user059": "pass059",
+                "user060": "pass060",
+                "user061": "pass061",
+                "user062": "pass062",
+                "user063": "pass063",
+                "user064": "pass064",
+                "user065": "pass065",
+                "user066": "pass066",
+                "user067": "pass067",
+                "user068": "pass068",
+                "user069": "pass069",
+                "user070": "pass070",
+                "user071": "pass071",
+                "user072": "pass072",
+                "user073": "pass073",
+                "user074": "pass074",
+                "user075": "pass075",
+                "user076": "pass076",
+                "user077": "pass077",
+                "user078": "pass078",
+                "user079": "pass079",
+                "user080": "pass080",
+                "user081": "pass081",
+                "user082": "pass082",
+                "user083": "pass083",
+                "user084": "pass084",
+                "user085": "pass085",
+                "user086": "pass086",
+                "user087": "pass087",
+                "user088": "pass088",
+                "user089": "pass089",
+                "user090": "pass090",
+                "user091": "pass091",
+                "user092": "pass092",
+                "user093": "pass093",
+                "user094": "pass094",
+                "user095": "pass095",
+                "user096": "pass096",
+                "user097": "pass097",
+                "user098": "pass098",
+                "user099": "pass099",
+                "user100": "pass100"
+            };
+
+            // Open login modal
+            function openLoginModal() {
+                loginModal.style.display = 'flex';
+            }
+
+            loginLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                openLoginModal();
+            });
+
+            openLoginBtn.addEventListener('click', function() {
+                loginOverlay.style.display = 'none';
+                openLoginModal();
+            });
+
+            // Close modal
+            closeModal.addEventListener('click', function() {
+                loginModal.style.display = 'none';
+            });
+
+            // Close modal when clicking outside
+            window.addEventListener('click', function(e) {
+                if (e.target === loginModal) {
+                    loginModal.style.display = 'none';
+                }
+            });
+
+            // Form validation
+            loginForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const username = document.getElementById('username').value.trim();
+                const password = document.getElementById('password').value;
+                
+                // Reset errors
+                document.querySelectorAll('.form-group').forEach(group => {
+                    group.classList.remove('invalid');
+                });
+                
+                let isValid = true;
+                
+                // Validate username
+                if (!username) {
+                    document.querySelector('#username').closest('.form-group').classList.add('invalid');
+                    isValid = false;
+                }
+                
+                // Validate password
+                if (!password) {
+                    document.querySelector('#password').closest('.form-group').classList.add('invalid');
+                    isValid = false;
+                }
+                
+                if (isValid) {
+                    // Simulate login process
+                    loginMessage.innerHTML = '<div class="text-center"><div class="spinner"></div> جاري تسجيل الدخول...</div>';
+                    
+                    setTimeout(function() {
+                        if (users[username] && users[username] === password) {
+                            loginMessage.innerHTML = '<div class="success-message">تم تسجيل الدخول بنجاح! مرحباً بك في لوحة التحكم.</div>';
+                            // In a real application, you would redirect to admin panel
+                            setTimeout(function() {
+                                loginModal.style.display = 'none';
+                                loginMessage.innerHTML = '';
+                                loginOverlay.style.display = 'none';
+                                showNotification('مرحباً بك! يمكنك الآن الوصول إلى جميع الخدمات', 'success');
+                            }, 1500);
+                        } else {
+                            loginMessage.innerHTML = '<div class="error-message">اسم المستخدم أو كلمة المرور غير صحيحة!</div>';
+                        }
+                    }, 1500);
+                }
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Add animation to elements when they come into view
+            const animateOnScroll = function() {
+                const elements = document.querySelectorAll('.fade-in');
+                
+                elements.forEach(element => {
+                    const elementPosition = element.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.3;
+                    
+                    if (elementPosition < screenPosition) {
+                        element.classList.add('appear');
+                    }
+                });
+            };
+
+            // Listen for scroll events
+            window.addEventListener('scroll', animateOnScroll);
+            
+            // Trigger once on load
+            animateOnScroll();
+
+            // Form validation for all forms
+            document.querySelectorAll('input, textarea').forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.classList.remove('invalid');
+                });
+            });
+
+            // Add hover effect to cards
+            document.querySelectorAll('.info-card, .service-card, .activity-card, .platform-card, .feature-card, .download-card, .document-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Mobile menu toggle (if needed for smaller screens)
+            const mobileMenuButton = document.createElement('button');
+            mobileMenuButton.innerHTML = '☰';
+            mobileMenuButton.className = 'mobile-menu-btn';
+            mobileMenuButton.style.cssText = 'display: none; background: none; border: none; font-size: 1.5rem; color: white; cursor: pointer;';
+            
+            const headerContent = document.querySelector('.header-content');
+            headerContent.insertBefore(mobileMenuButton, headerContent.firstChild);
+            
+            // Responsive adjustments
+            function checkScreenSize() {
+                const nav = document.querySelector('nav');
+                if (window.innerWidth <= 768) {
+                    mobileMenuButton.style.display = 'block';
+                    nav.style.display = 'none';
+                } else {
+                    mobileMenuButton.style.display = 'none';
+                    nav.style.display = 'block';
+                }
+            }
+            
+            window.addEventListener('resize', checkScreenSize);
+            checkScreenSize();
+            
+            mobileMenuButton.addEventListener('click', function() {
+                const nav = document.querySelector('nav');
+                if (nav.style.display === 'block') {
+                    nav.style.display = 'none';
+                } else {
+                    nav.style.display = 'block';
+                }
+            });
+
+            // Add current year to copyright
+            const currentYear = new Date().getFullYear();
+            document.querySelector('.copyright p').innerHTML = `&copy; ${currentYear} مديرية التربية لولاية تيسمسيلت. جميع الحقوق محفوظة.`;
+
+            // Show notification function
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.className = `notification notification-${type}`;
+                notification.textContent = message;
+                
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.classList.add('show');
+                }, 100);
+                
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                    setTimeout(() => {
+                        document.body.removeChild(notification);
+                    }, 300);
+                }, 3000);
+            }
+
+            // FAQ accordion functionality
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const isOpen = answer.classList.contains('open');
+                    
+                    // Close all answers
+                    document.querySelectorAll('.faq-answer').forEach(ans => {
+                        ans.classList.remove('open');
+                    });
+                    
+                    // Toggle current answer
+                    if (!isOpen) {
+                        answer.classList.add('open');
+                    }
+                    
+                    // Rotate plus/minus icon
+                    const icon = this.querySelector('span:last-child');
+                    icon.textContent = isOpen ? '+' : '−';
+                });
+            });
+
+            // Scroll to top button
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollToTopBtn.style.display = 'block';
+                } else {
+                    scrollToTopBtn.style.display = 'none';
+                }
+            });
+            
+            scrollToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Calendar event highlighting
+            document.querySelectorAll('.calendar-date.event').forEach(date => {
+                date.title = 'امتحان نهاية الفصل الأول';
+            });
+
+            // Newsletter form submission
+            const newsletterForm = document.querySelector('.newsletter-form form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('input[type="email"]').value;
+                    showNotification(`تم الاشتراك بنجاح باستخدام البريد: ${email}`, 'success');
+                    this.reset();
+                });
+            }
+
+            // Download button functionality
+            document.querySelectorAll('.download-card .btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const card = this.closest('.download-card');
+                    const title = card.querySelector('h3').textContent;
+                    showNotification(`جاري تحميل ${title}...`, 'info');
+                    // In a real application, this would trigger the actual download
+                });
+            });
+
+            // Add service worker registration for PWA support
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function() {
+                    navigator.serviceWorker.register('/sw.js').then(function(registration) {
+                        console.log('ServiceWorker registration successful with scope: ', registration.scope);
+                    }, function(err) {
+                        console.log('ServiceWorker registration failed: ', err);
+                    });
+                });
+            }
+
+            // Add performance monitoring
+            window.addEventListener('load', function() {
+                const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+                console.log(`Page loaded in ${loadTime} milliseconds`);
+            });
+
+            // Add accessibility improvements
+            document.addEventListener('keydown', function(e) {
+                // Allow users to skip to main content with Tab key
+                if (e.key === 'Tab' && e.target === document.body) {
+                    const mainContent = document.querySelector('main') || document.querySelector('.main-content');
+                    if (mainContent) {
+                        mainContent.setAttribute('tabindex', '-1');
+                        mainContent.focus();
+                    }
+                }
+            });
+
+            // Add dark mode toggle functionality
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+                
+                // Save preference to localStorage
+                if (document.body.classList.contains('dark-mode')) {
+                    localStorage.setItem('darkMode', 'enabled');
+                } else {
+                    localStorage.setItem('darkMode', 'disabled');
+                }
+            }
+
+            // Check for saved dark mode preference
+            window.addEventListener('DOMContentLoaded', function() {
+                if (localStorage.getItem('darkMode') === 'enabled') {
+                    document.body.classList.add('dark-mode');
+                }
+            });
+
+            // Add keyboard navigation support
+            document.addEventListener('keydown', function(e) {
+                // Close modal with Escape key
+                if (e.key === 'Escape' && loginModal.style.display === 'flex') {
+                    loginModal.style.display = 'none';
+                }
+            });
+
+            // Add focus trap for modal
+            function trapFocus(element) {
+                const focusableElements = element.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+
+                element.addEventListener('keydown', function(e) {
+                    if (e.key === 'Tab') {
+                        if (e.shiftKey) {
+                            if (document.activeElement === firstElement) {
+                                lastElement.focus();
+                                e.preventDefault();
+                            }
+                        } else {
+                            if (document.activeElement === lastElement) {
+                                firstElement.focus();
+                                e.preventDefault();
+                            }
+                        }
+                    }
+                });
+            }
+
+            trapFocus(loginModal);
+
+            // Add loading animation for images
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    this.style.opacity = '1';
+                });
+                
+                img.style.opacity = '0';
+                img.style.transition = 'opacity 0.3s ease';
+            });
+
+            // Add animation to section titles when they come into view
+            const sectionTitles = document.querySelectorAll('.section-title h2');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            sectionTitles.forEach(title => {
+                observer.observe(title);
+            });
+
+            // Simulate loading of additional content
+            console.log("تم تحميل الموقع بنجاح");
+
+            // Add smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add loading indicator for slow connections
+            window.addEventListener('load', function() {
+                const loadingIndicator = document.createElement('div');
+                loadingIndicator.className = 'loading';
+                loadingIndicator.innerHTML = '<div class="loading-spinner"></div>';
+                loadingIndicator.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(255,255,255,0.8);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    z-index: 9999;
+                `;
+                
+                document.body.appendChild(loadingIndicator);
+                
+                setTimeout(() => {
+                    loadingIndicator.style.opacity = '0';
+                    setTimeout(() => {
+                        document.body.removeChild(loadingIndicator);
+                    }, 300);
+                }, 500);
+            });
+
+            // Add print button functionality
+            const printButton = document.createElement('button');
+            printButton.innerHTML = '<i class="fas fa-print"></i> طباعة';
+            printButton.className = 'btn';
+            printButton.style.cssText = 'position: fixed; bottom: 20px; left: 20px; z-index: 1000;';
+            
+            document.body.appendChild(printButton);
+            
+            printButton.addEventListener('click', function() {
+                window.print();
+            });
+
+            // Add search functionality
+            const searchInput = document.createElement('input');
+            searchInput.type = 'text';
+            searchInput.placeholder = 'بحث...';
+            searchInput.style.cssText = 'padding: 8px 15px; border-radius: 20px; border: 1px solid #ddd; margin-left: 15px;';
+            
+            const nav = document.querySelector('nav ul');
+            if (nav) {
+                const searchLi = document.createElement('li');
+                searchLi.appendChild(searchInput);
+                nav.appendChild(searchLi);
+            }
+
+            // Add search functionality
+            searchInput.addEventListener('keyup', function() {
+                const searchTerm = this.value.toLowerCase();
+                const sections = document.querySelectorAll('section');
+                
+                sections.forEach(section => {
+                    const text = section.textContent.toLowerCase();
+                    if (text.includes(searchTerm)) {
+                        section.style.display = 'block';
+                    } else {
+                        section.style.display = 'none';
+                    }
+                });
+            });
+
+            // Add social sharing functionality
+            document.querySelectorAll('.social-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const url = window.location.href;
+                    const text = document.title;
+                    
+                    if (this.querySelector('.fa-facebook-f')) {
+                        window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}&t=${encodeURIComponent(text)}`, '_blank');
+                    } else if (this.querySelector('.fa-twitter')) {
+                        window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank');
+                    } else if (this.querySelector('.fa-instagram')) {
+                        // Instagram sharing requires a different approach
+                        showNotification('مشاركة على إنستغرام تحتاج إلى تطبيق الهاتف', 'info');
+                    } else if (this.querySelector('.fa-youtube')) {
+                        // YouTube link
+                        window.open('https://www.youtube.com', '_blank');
+                    }
+                });
+            });
+
+            // Add cookie consent
+            function showCookieConsent() {
+                if (!localStorage.getItem('cookieConsent')) {
+                    const consent = confirm('يستخدم هذا الموقع ملفات تعريف الارتباط لتحسين تجربتك. هل توافق على ذلك؟');
+                    if (consent) {
+                        localStorage.setItem('cookieConsent', 'true');
+                        showNotification('شكرًا لموافقتك على ملفات تعريف الارتباط', 'success');
+                    }
+                }
+            }
+
+            showCookieConsent();
+
+            // Add animation to all cards on page load
+            const allCards = document.querySelectorAll('.info-card, .service-card, .activity-card, .platform-card, .feature-card, .stat-card, .activity-card, .platform-card, .download-card, .document-card, .award-card');
+            allCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+                card.classList.add('fade-in');
+            });
+
+            // Add parallax effect to hero section
+            window.addEventListener('scroll', function() {
+                const scrollPosition = window.pageYOffset;
+                const hero = document.querySelector('.hero');
+                if (hero) {
+                    hero.style.backgroundPositionY = `${scrollPosition * 0.5}px`;
+                }
+            });
+
+            // Add auto-advancing carousel for gallery
+            let currentGalleryIndex = 0;
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            function advanceGallery() {
+                galleryItems.forEach((item, index) => {
+                    item.style.opacity = index === currentGalleryIndex ? '1' : '0.7';
+                    item.style.transform = index === currentGalleryIndex ? 'scale(1.05)' : 'scale(1)';
+                });
+                
+                currentGalleryIndex = (currentGalleryIndex + 1) % galleryItems.length;
+            }
+            
+            if (galleryItems.length > 0) {
+                setInterval(advanceGallery, 3000);
+            }
+
+            // Add form validation for newsletter
+            const newsletterEmail = document.querySelector('.newsletter-form input[type="email"]');
+            if (newsletterEmail) {
+                newsletterEmail.addEventListener('blur', function() {
+                    const email = this.value;
+                    if (email && !validateEmail(email)) {
+                        this.style.borderColor = 'red';
+                        showNotification('الرجاء إدخال بريد إلكتروني صحيح', 'error');
+                    } else {
+                        this.style.borderColor = '';
+                    }
+                });
+            }
+
+            // Function to validate email format
+            function validateEmail(email) {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(email);
+            }
+
+            // Add loading animation to buttons
+            document.querySelectorAll('.btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<div class="spinner" style="width: 15px; height: 15px; border-width: 2px;"></div>';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.disabled = false;
+                    }, 1000);
+                });
+            });
+
+            // Add smooth transition to dark mode
+            const style = document.createElement('style');
+            style.innerHTML = `
+                body {
+                    transition: background-color 0.3s ease, color 0.3s ease;
+                }
+                
+                .dark-mode {
+                    transition: background-color 0.3s ease, color 0.3s ease;
+                }
+            `;
+            document.head.appendChild(style);
+
+            // Add animation to timeline items
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            timelineItems.forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.2}s`;
+                item.classList.add('fade-in');
+            });
+
+            // Add hover effect to timeline items
+            timelineItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateX(10px)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateX(0)';
+                });
+            });
+
+            // Add animation to testimonials
+            const testimonials = document.querySelectorAll('.testimonial-card');
+            testimonials.forEach((testimonial, index) => {
+                testimonial.style.animationDelay = `${index * 0.1}s`;
+                testimonial.classList.add('fade-in');
+            });
+
+            // Add animation to team members
+            const teamMembers = document.querySelectorAll('.team-member');
+            teamMembers.forEach((member, index) => {
+                member.style.animationDelay = `${index * 0.1}s`;
+                member.classList.add('fade-in');
+            });
+
+            // Add animation to projects
+            const projects = document.querySelectorAll('.project-card');
+            projects.forEach((project, index) => {
+                project.style.animationDelay = `${index * 0.1}s`;
+                project.classList.add('fade-in');
+            });
+
+            // Add animation to partners
+            const partners = document.querySelectorAll('.partner-logo');
+            partners.forEach((partner, index) => {
+                partner.style.animationDelay = `${index * 0.1}s`;
+                partner.classList.add('fade-in');
+            });
+
+            // Add animation to awards
+            const awards = document.querySelectorAll('.award-card');
+            awards.forEach((award, index) => {
+                award.style.animationDelay = `${index * 0.1}s`;
+                award.classList.add('fade-in');
+            });
+
+            // Add animation to documents
+            const documents = document.querySelectorAll('.document-card');
+            documents.forEach((document, index) => {
+                document.style.animationDelay = `${index * 0.1}s`;
+                document.classList.add('fade-in');
+            });
+
+            // Add animation to downloads
+            const downloads = document.querySelectorAll('.download-card');
+            downloads.forEach((download, index) => {
+                download.style.animationDelay = `${index * 0.1}s`;
+                download.classList.add('fade-in');
+            });
+
+            // Add animation to FAQs
+            const faqs = document.querySelectorAll('.faq-item');
+            faqs.forEach((faq, index) => {
+                faq.style.animationDelay = `${index * 0.1}s`;
+                faq.classList.add('fade-in');
+            });
+
+            // Add animation to stats
+            const stats = document.querySelectorAll('.stat-card');
+            stats.forEach((stat, index) => {
+                stat.style.animationDelay = `${index * 0.1}s`;
+                stat.classList.add('fade-in');
+            });
+
+            // Add animation to contact items
+            const contactItems = document.querySelectorAll('.contact-item');
+            contactItems.forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.1}s`;
+                item.classList.add('fade-in');
+            });
+
+            // Add animation to footer sections
+            const footerSections = document.querySelectorAll('.footer-section');
+            footerSections.forEach((section, index) => {
+                section.style.animationDelay = `${index * 0.1}s`;
+                section.classList.add('fade-in');
+            });
+
+            // Trigger all animations
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach(el => {
+                    el.classList.add('appear');
+                });
+            }, 100);
+        });
+
+        // Additional JavaScript functions for enhanced functionality
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('password');
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+        }
+
+        // Function to validate phone number format
+        function validatePhone(phone) {
+            const re = /^[\+]?[0-9\s\-\(\)]{7,}$/;
+            return re.test(phone);
+        }
+
+        // Add notification styles
+        const notificationStyles = `
+            .notification {
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                padding: 15px 20px;
+                border-radius: 5px;
+                color: white;
+                font-weight: bold;
+                z-index: 10000;
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .notification.show {
+                transform: translateX(0);
+            }
+            
+            .notification-success {
+                background: #4CAF50;
+            }
+            
+            .notification-error {
+                background: #f44336;
+            }
+            
+            .notification-info {
+                background: #2196F3;
+            }
+        `;
+        
+        const styleSheet = document.createElement("style");
+        styleSheet.innerText = notificationStyles;
+        document.head.appendChild(styleSheet);
+
+        // Add print styles
+        const printStyles = `
+            @media print {
+                header, nav, .btn, .login-link, .modal, footer, .login-overlay, .scroll-to-top, .mobile-menu-btn {
+                    display: none !important;
+                }
+                
+                body {
+                    background: white !important;
+                    color: black !important;
+                }
+                
+                .section {
+                    page-break-inside: avoid;
+                }
+                
+                .hero {
+                    background: none !important;
+                    color: black !important;
+                    height: auto;
+                }
+                
+                .hero::before {
+                    display: none;
+                }
+                
+                .map-container {
+                    height: 300px !important;
+                }
+            }
+        `;
+        
+        const printStyleSheet = document.createElement("style");
+        printStyleSheet.innerText = printStyles;
+        document.head.appendChild(printStyleSheet);
+
+        // Add analytics tracking (simulated)
+        function trackEvent(category, action, label) {
+            console.log(`Tracking Event - Category: ${category}, Action: ${action}, Label: ${label}`);
+            // In a real implementation, this would send data to an analytics service
+        }
+
+        // Track page views
+        window.addEventListener('load', function() {
+            trackEvent('Page', 'View', document.title);
+        });
+
+        // Track link clicks
+        document.addEventListener('click', function(e) {
+            if (e.target.tagName === 'A') {
+                trackEvent('Link', 'Click', e.target.href);
+            }
+        });
+
+        // Track form submissions
+        document.addEventListener('submit', function(e) {
+            trackEvent('Form', 'Submit', e.target.id);
+        });
+    </script>
+</body>
+</html>
